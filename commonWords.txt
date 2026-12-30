@@ -386,7 +386,6 @@ tandaan
 kalimutan
 kinalimutan
 makalimutan
-nakalimutan
 mamatay
 namatay
 patayin
@@ -405,7 +404,6 @@ tumakas
 labanan
 lumaban
 nanalo
-manalo
 matalo
 talunin
 magkaroon
@@ -450,7 +448,6 @@ karagatan
 katawan
 ulo
 buhok
-mata
 ilong
 bibig
 ngipin
@@ -466,7 +463,6 @@ tuhod
 binti
 paa
 dugo
-buto
 balat
 bayag
 damit
@@ -682,12 +678,10 @@ nobya
 jowa
 syota
 bebe
-baby
 bhie
 bhe
 beh
 babe
-labyu
 lablab
 tadhana
 forever
@@ -710,7 +704,6 @@ luma
 dati
 kamatayan
 patay
-ligaya
 saya
 masaya
 kasiyahan
@@ -788,7 +781,6 @@ barkada
 tropa
 tropang
 kabarkada
-kapitbahay
 kasama
 kaaway
 kabayan
@@ -869,7 +861,6 @@ dalampasigan
 bulkan
 talon
 habagat
-amihan
 taginit
 tagulan
 taglamig
@@ -964,7 +955,6 @@ wika
 salita
 kultura
 kalayaan
-bayani
 bayanihan
 mabuhay
 lakas
@@ -998,7 +988,6 @@ caldereta
 menudo
 afritada
 mechado
-karekare
 pinakbet
 bulalo
 pares
@@ -1064,7 +1053,6 @@ betamax
 proben
 chicharon
 bagnet
-halohalo
 taho
 kape
 gatas
@@ -1115,7 +1103,6 @@ sorbetes
 serbesa
 beer
 alak
-redhorse
 sanmig
 sanmiguel
 emperador
@@ -1156,10 +1143,6 @@ tarsier
 tamaraw
 aspin
 puspin
-bantay
-muning
-mingming
-tagpi
 maganda
 gandang
 ganda
@@ -1293,19 +1276,15 @@ naku
 nako
 hay
 aray
-uy
 sus
 susmaryosep
 jusko
 diyos
-diyosko
 panginoon
 hesus
-jesus
 santo
 santa
 simbahan
-simbanggabi
 dasal
 panalangin
 biyaya
@@ -1314,20 +1293,16 @@ amen
 anghel
 pasyon
 nazareno
-santonino
 mamamary
 rosaryo
 novena
 pasko
-paskona
-bagongtaon
 nochebuena
 parol
 semanasanta
 undas
 fiesta
 pista
-pilipinas
 pilipino
 pilipina
 filipino
@@ -1348,7 +1323,6 @@ pangasinense
 maranao
 tausug
 igorot
-cebuano
 luzon
 visayas
 mindanao
@@ -1363,16 +1337,13 @@ caloocan
 marikina
 malabon
 navotas
-valenzuela
 paranaque
 laspinas
 muntinlupa
 mandaluyong
-sanjuan
 antipolo
 cavite
 laguna
-batangas
 rizal
 bulacan
 pampanga
@@ -1440,7 +1411,6 @@ tawitawi
 subic
 clark
 olongapo
-angeles
 calamba
 santarosa
 lipa
@@ -1459,7 +1429,6 @@ katipunan
 intramuros
 luneta
 edsa
-ayala
 ortigas
 alabang
 jeep
@@ -1486,7 +1455,6 @@ angkas
 joyride
 grab
 habalhabal
-jollibee
 jabee
 mcdo
 chowking
@@ -1516,7 +1484,6 @@ maynilad
 gma
 abscbn
 tv5
-eatbulaga
 showtime
 pbb
 shopee
@@ -1525,7 +1492,6 @@ tiktok
 facebook
 messenger
 wifi
-pisowifi
 comshop
 pisonet
 load
@@ -1557,8 +1523,6 @@ kayumanggi
 abo
 bilog
 parisukat
-sanaall
-sanaol
 charot
 petmalu
 werpa
@@ -1568,26 +1532,19 @@ chismosa
 tsismosa
 omsim
 awit
-ediwow
 edi
 gora
 hatdog
-hakdog
-haynako
 bahala
-bahalana
 tara
-tarana
 kalma
 squammy
 dasurv
 dasurb
 pabebe
-shotpuno
 walwal
 budol
 nabudol
-budots
 jejemon
 jejemaster
 beshy
@@ -1597,7 +1554,6 @@ bet
 pak
 ganern
 keri
-kerilang
 achieve
 jeproks
 chicks
@@ -1659,8 +1615,6 @@ deped
 sss
 philhealth
 pagibigfund
-pinoypride
-proudpinoy
 bangsamoro
 moro
 luntian
@@ -1677,13 +1631,11 @@ jackenpoy
 taguan
 luksongtinik
 luksongbaka
-bahaykubo
 sampaguita
 gumamela
 narra
 anahaw
 ylangylang
-gihigugma
 palangga
 pinangga
 maayong
@@ -1697,7 +1649,6 @@ ambot
 nimo
 laag
 bai
-dong
 oy
 unsa
 asa
@@ -1783,7 +1734,6 @@ tandangsora
 melchora
 quirino
 arroyo
-juandelacruz
 kaugalian
 tradisyon
 komunidad
@@ -1878,7 +1828,6 @@ mabangis
 kisig
 makisig
 matikas
-dalisay
 wagas
 dakila
 marangal
@@ -2105,7 +2054,6 @@ mayang
 pulang
 berdeng
 puting
-galang
 salbaheng
 luntiang
 mukhang

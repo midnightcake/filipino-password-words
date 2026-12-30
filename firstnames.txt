@@ -113,7 +113,6 @@ jeremy
 jericho
 jerome
 jhon
-joaquin
 jordan
 justin
 kenneth
@@ -166,6 +165,7 @@ kaloy
 totoy
 bong
 bongbong
+dong
 noy
 noynoy
 peping
@@ -176,6 +176,7 @@ ambo
 andoy
 ador
 badong
+baby
 balong
 bebang
 berto
@@ -322,6 +323,7 @@ yoyong
 yoyoy
 zeny
 zosimo
+bantay
 browny
 brownie
 blacky
@@ -334,6 +336,8 @@ mochi
 peanut
 chewy
 pepper
+muning
+tagpi
 snoopy
 bruno
 max
@@ -344,6 +348,7 @@ abigail
 aileen
 aira
 aiza
+amihan
 analyn
 angeline
 anna
@@ -376,7 +381,6 @@ donna
 elena
 elsa
 erlinda
-estrella
 evangeline
 evelyn
 fatima
@@ -415,6 +419,7 @@ kimberly
 kristel
 leonora
 liezl
+ligaya
 liza
 lorna
 lourdes
@@ -433,7 +438,6 @@ marivic
 mary
 maryann
 marygrace
-maryjane
 maryjoy
 maryrose
 mayumi
@@ -454,7 +458,6 @@ remedios
 rhea
 rochelle
 rosalie
-rosario
 roselyn
 rosemarie
 rowena
@@ -483,17 +486,16 @@ allan
 alvin
 andres
 angelito
-antonio
 ariel
 arman
 armando
 arnel
 arnold
 arturo
+bayani
 benedict
 benigno
 benjamin
-bernardo
 bryan
 carlito
 carlos
@@ -519,11 +521,9 @@ eugene
 felipe
 ferdinand
 fernando
-francisco
 gerald
 gerardo
 gilbert
-gregorio
 harold
 hernan
 isagani
@@ -546,7 +546,6 @@ johnpaul
 johnrey
 jomar
 jonathan
-jose
 josemarie
 joselito
 joseph
@@ -557,8 +556,6 @@ junrey
 karl
 larry
 leandro
-lorenzo
-manuel
 marco
 mario
 markangelo
@@ -598,13 +595,9 @@ ronaldo
 ronnel
 ruben
 ryan
-salvador
 samuel
-santiago
 sergio
-teodoro
 tomas
-vicente
 victor
 virgilio
 wilfredo
