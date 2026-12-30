@@ -166,7 +166,6 @@ kaloy
 totoy
 bong
 bongbong
-dong
 noy
 noynoy
 peping
@@ -177,7 +176,6 @@ ambo
 andoy
 ador
 badong
-baby
 balong
 bebang
 berto
@@ -219,7 +217,6 @@ gina
 ging
 gigi
 goryo
-ihaw
 imang
 intoy
 isko
@@ -325,7 +322,6 @@ yoyong
 yoyoy
 zeny
 zosimo
-bantay
 browny
 brownie
 blacky
@@ -338,8 +334,6 @@ mochi
 peanut
 chewy
 pepper
-muning
-tagpi
 snoopy
 bruno
 max
@@ -350,7 +344,6 @@ abigail
 aileen
 aira
 aiza
-amihan
 analyn
 angeline
 anna
@@ -422,7 +415,6 @@ kimberly
 kristel
 leonora
 liezl
-ligaya
 liza
 lorna
 lourdes
@@ -498,7 +490,6 @@ armando
 arnel
 arnold
 arturo
-bayani
 benedict
 benigno
 benjamin

@@ -37,7 +37,6 @@ devera
 decastro
 sanjose
 sanpedro
-sanjuan
 santosreyes
 aguilar
 alcantara
@@ -45,7 +44,6 @@ alonzo
 aragon
 arcilla
 asuncion
-ayala
 balmaceda
 balingit
 barrameda
@@ -98,7 +96,6 @@ fuentes
 galvez
 gamboa
 geronimo
-gregorio
 guanzon
 guinto
 hilario
@@ -106,7 +103,6 @@ honasan
 ilustre
 isidro
 jalandoni
-joaquin
 labrador
 lacsamana
 lapid
@@ -133,7 +129,6 @@ maranan
 marcelo
 marcos
 mariano
-mata
 mateo
 matias
 mariveles
@@ -164,12 +159,9 @@ remulla
 resurreccion
 revilla
 ricafort
-rosario
 sagun
 salcedo
-salvador
 samonte
-santiago
 sarmiento
 sebastian
 simbulan
@@ -180,13 +172,10 @@ tadeo
 tagle
 tapia
 tatlonghari
-teodoro
 tugade
 tupas
-uy
 velarde
 veloso
-vicente
 villafuerte
 villamor
 villegas
@@ -205,8 +194,6 @@ agustin
 alvarez
 amparo
 andrada
-angeles
-antonio
 araneta
 arellano
 atienza
@@ -220,7 +207,6 @@ banaag
 belmonte
 beltran
 benitez
-bernardo
 bonifacio
 borja
 buenaventura
@@ -242,10 +228,8 @@ corpuz
 cortez
 cuevas
 custodio
-dalisay
 datu
 guzman
-jesus
 leon
 vera
 pena
@@ -258,12 +242,9 @@ enriquez
 escobar
 espinosa
 espiritu
-estrella
 evangelista
 fajardo
 ferrer
-francisco
-galang
 gatchalian
 gatdula
 go
@@ -283,7 +264,6 @@ laurel
 lazaro
 lim
 liwanag
-lorenzo
 lozada
 lucero
 luna
@@ -296,9 +276,7 @@ magno
 magsaysay
 malonzo
 manalastas
-manalo
 mangubat
-manuel
 marasigan
 marquez
 martinez
@@ -328,8 +306,6 @@ roxas
 salazar
 salonga
 samson
-san
-jose
 sanchez
 serrano
 sison
@@ -342,7 +318,6 @@ trinidad
 tuazon
 umali
 valencia
-valenzuela
 velasco
 vergara
 villar
